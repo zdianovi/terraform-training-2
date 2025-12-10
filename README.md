@@ -1,2 +1,2 @@
 # terraform-training-2
-HW 4 and on
+HW 6 and on
